@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apple(India) Clone</title>
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="flex justify-center items-center bg-[rgb(20,20,20)]">
+      <div
+        class="flex md:gap-10 text-[11px] bg-[rgb(20,20,20)] text-[rgba(255,255,255,0.8)] h-10 md:justify-center gap-65 items-center font-700"
+      >
+        <img src="assets/icons8-apple-logo-50.png" alt="logo" class="w-4 h-4" />
+        <a href="#" class="hidden md:block hover:text-white">Store</a>
+        <a href="#" class="hidden md:block hover:text-white">Mac</a>
+        <a href="#" class="hidden md:block hover:text-white">iPad</a>
+        <a href="#" class="hidden md:block hover:text-white">iPhone</a>
+        <a href="#" class="hidden md:block hover:text-white">Watch</a>
+        <a href="#" class="hidden md:block hover:text-white">AirPods</a>
+        <a href="#" class="hidden md:block hover:text-white">TV & Home</a>
+        <a href="#" class="hidden md:block hover:text-white">Entertainment</a>
+        <a href="#" class="hidden md:block hover:text-white">Accessories</a>
+        <a href="#" class="hidden md:block hover:text-white">Support</a>
+        <div class="flex md:gap-10 gap-5">
+          <img src="assets/icons8-search-30.png" alt="logo" class="w-4 h-4" />
+          <img
+            src="assets/icons8-shopping-bag-50.png"
+            alt="logo"
+            class="w-4 h-4"
+          />
+          <button id="menu-toggle">
+            <img
+              src="https://img.icons8.com/?size=100&id=82749&format=png&color=FFFFFF"
+              alt="menu"
+              class="w-4 h-4 md:hidden"
+            />
+          </button>
+        </div>
+
+        <div
+          id="mobile-menu"
+          class="hidden fixed inset-0 bg-black text-white flex items-center justify-center z-50"
+        >
+          <div
+            id="menu-content"
+            class="flex flex-col items-center space-y-6 text-lg"
+          >
+            <a href="#" class="block hover:text-gray-400">Store</a>
+            <a href="#" class="block hover:text-gray-400">Mac</a>
+            <a href="#" class="block hover:text-gray-400">iPad</a>
+            <a href="#" class="block hover:text-gray-400">iPhone</a>
+            <a href="#" class="block hover:text-gray-400">Watch</a>
+            <a href="#" class="block hover:text-gray-400">AirPods</a>
+            <a href="#" class="block hover:text-gray-400">TV & Home</a>
+            <a href="#" class="block hover:text-gray-400">Entertainment</a>
+            <a href="#" class="block hover:text-gray-400">Accessories</a>
+            <a href="#" class="block hover:text-gray-400">Support</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div
+      class="bg-[rgb(38,38,38)] text-white font-500 flex justify-center items-center text-[11px] md:h-9 h-12 flex-wrap"
+    >
+      <p class="font-500 text-center px-5">
+        Get ₹5000 instant cashback on iPhone 17 Pro with eligible cards. Plus up
+        to 6 months of No Cost EMI.‡
+        <span class="text-blue-600 text-[12px] font-bold">Buy ></span>
+      </p>
+    </div>
+
+    <!-- hero -->
+
+    <div class="bg-black w-full">
+      <div
+        class="w-full h-[35%] text-white flex items-center justify-center flex-col gap-3 pt-11"
+      >
+        <p class="text-5xl font-extrabold">iPhone 17 Pro</p>
+        <p class="text-2xl font-bold">All out Pro</p>
+        <div class="space-x-4">
+          <button
+            class="bg-sky-700 rounded-4xl px-5 py-1.5 font-semibold hover:bg-sky-800"
+          >
+            Learn more
+          </button>
+          <button
+            class="bg-black border-2 rounded-4xl border-sky-700 py-1.5 px-4 text-sky-700 font-semibold hover:text-sky-800 hover:border-sky-800 hover:bg-[rgb(7,7,7)]"
+          >
+            Buy
+          </button>
+        </div>
+      </div>
+      <div
+        class="flex justify-center items-center overflow-y-hidden bg-black mt-4"
+      >
+        <img
+          src="https://images.macrumors.com/article-new/2025/09/iPhone-17-Pro-Cosmic-Orange.jpg"
+          alt="ip17"
+          class="w-270"
+        />
+      </div>
+    </div>
+    <div class="bg-[rgb(245, 245, 247)] w-full mt-3 bg-[rgb(247,245,247)]">
+      <div
+        class="w-full h-[35%] text-black flex items-center justify-center flex-col gap-1 pt-11 bg-[rgb(247,245,247)]"
+      >
+        <p class="text-5xl font-bold">iPhone Air</p>
+        <p class="text-2xl font-bold">The thinnest iPhone ever.</p>
+        <p class="text-2xl font-bold">With the power of pro inside</p>
+        <div class="space-x-4 mt-2.5">
+          <button
+            class="bg-sky-700 rounded-4xl px-5 py-1.5 text-white font-semibold hover:bg-sky-800"
+          >
+            Learn more
+          </button>
+          <button
+            class="bg-[rgb(247,245,247)] border-2 rounded-4xl border-sky-700 py-1.5 px-4 text-sky-700 font-semibold hover:text-sky-800 hover:border-sky-800 hover:bg-sky-200"
+          >
+            Buy
+          </button>
+        </div>
+      </div>
+      <div
+        class="flex justify-center items-center overflow-y-hidden bg-[rgb(247,245,247)]"
+      >
+        <img src="assets/ipair.jpg" alt="ip17" class="w-full" />
+      </div>
+    </div>
+
+    <div class="bg-[rgb(245, 245, 247)] w-full mt-3 bg-[rgb(247,245,247)]">
+      <div
+        class="w-full h-[35%] text-black flex items-center justify-center flex-col gap-1 pt-11 bg-[rgb(247,245,247)]"
+      >
+        <p class="text-5xl font-bold">iPhone 17</p>
+        <p class="text-2xl font-semibold">Magichromatic</p>
+
+        <div class="space-x-4 mt-2.5">
+          <button
+            class="bg-sky-700 rounded-4xl px-5 py-1.5 text-white font-semibold hover:bg-sky-800"
+          >
+            Learn more
+          </button>
+          <button
+            class="bg-[rgb(247,245,247)] border-2 rounded-4xl border-sky-700 py-1.5 px-4 text-sky-700 font-semibold hover:text-sky-800 hover:border-sky-800 hover:bg-sky-200"
+          >
+            Buy
+          </button>
+        </div>
+      </div>
+      <div
+        class="flex justify-center items-center overflow-y-hidden bg-[rgb(247,245,247)] mt-4"
+      >
+        <img
+          src="https://www.exitshop.cz/files/691/media/blog_gallery/bf16806b45fa830265786e1fde617307.jpg"
+          alt="ip17"
+          class="md:w-[65%] w-full"
+        />
+      </div>
+    </div>
+
+    <!-- second last section -->
+
+    <div
+      class="flex bg-white p-1.5 md:p-3 gap-3 justify-center items-stretch flex-wrap w-full"
+    >
+      <div
+        class="w-full md:w-[49%] bg-black flex flex-col justify-center items-center gap-3 px-5 py-7"
+      >
+        <p class="text-3xl font-bold text-white">MacBook Pro 14''</p>
+        <p class="text-xl font-semibold text-white">Supercharged by M5.</p>
+        <div class="space-x-4">
+          <button
+            class="bg-sky-700 text-white rounded-4xl px-5 py-1.5 font-semibold hover:bg-sky-800"
+          >
+            Learn more
+          </button>
+          <button
+            class="bg-black border-2 rounded-4xl border-sky-700 py-1.5 px-4 text-sky-700 font-semibold hover:text-sky-800 hover:border-sky-800 hover:bg-[rgb(7,7,7)]"
+          >
+            Buy
+          </button>
+        </div>
+        <img
+          src="https://www.apple.com/newsroom/images/2024/10/new-macbook-pro/article/Apple-MacBook-Pro-M4-lineup_big.jpg.large.jpg"
+          alt="macbook"
+          width="100%"
+        />
+      </div>
+
+      <div
+        class="w-full md:w-[49%] bg-white flex flex-col justify-center items-center gap-3 px-5 py-7"
+      >
+        <p class="text-3xl font-bold text-black">WATCH SERIES 11</p>
+        <p class="text-xl font-semibold text-black text-center">
+          The ultimate watch for a healthy life
+        </p>
+        <div class="space-x-4">
+          <button
+            class="bg-sky-700 text-white rounded-4xl px-5 py-1.5 font-semibold hover:bg-sky-800"
+          >
+            Learn more
+          </button>
+          <button
+            class="bg-white border-2 rounded-4xl border-sky-700 py-1.5 px-4 text-sky-700 font-semibold hover:text-sky-800 hover:border-sky-800 hover:bg-[rgb(7,7,7)]"
+          >
+            Buy
+          </button>
+        </div>
+        <img
+          src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/watch-compare-s11-202509?wid=520&hei=520&fmt=jpeg&qlt=90&.v=dWNxM2FBcWh6K3lqd1ZDZ0J0SmQzekFLdnpTWVk5T2JjWkxmaUh4TE96K0Fhc0dPaExJNGphZ3FWVWlwSk9MUjd1Z1M3bThWSUVZMVcrMUZmTjBCLzQ3emJ1eTV0WHMvNWc0cG1uZVhXdEU"
+          alt="watch-11-series"
+          width="70%"
+        />
+      </div>
+      <div
+        class="w-full md:w-[49%] bg-white flex flex-col justify-center items-center gap-3 px-5 py-7"
+      >
+        <p class="text-3xl font-bold text-black">AirPods Pro 3</p>
+        <p class="text-xl font-semibold text-black text-center">
+          The world's best in-ear Active Noise Cancellation.<sup>1</sup>
+        </p>
+        <div class="space-x-4">
+          <button
+            class="bg-sky-700 text-white rounded-4xl px-5 py-1.5 font-semibold hover:bg-sky-800"
+          >
+            Learn more
+          </button>
+          <button
+            class="bg-white border-2 rounded-4xl border-sky-700 py-1.5 px-4 text-sky-700 font-semibold hover:text-sky-800 hover:border-sky-800 hover:bg-[rgb(7,7,7)]"
+          >
+            Buy
+          </button>
+        </div>
+        <img
+          src="https://tse1.mm.bing.net/th/id/OIP.pZ3K_OUcjzWGpwrzAWJhXwHaEl?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3"
+          alt="watch-11-series"
+          class="w-full mt-10"
+        />
+      </div>
+      <div
+        class="w-full md:w-[49%] bg-black flex flex-col justify-center items-center gap-3 px-5 py-7"
+      >
+        <p class="text-3xl font-bold text-white">iPad Pro</p>
+        <p class="text-xl font-semibold text-white text-center">
+          Advanced AI performance and game-changing capabilities.
+        </p>
+        <div class="space-x-4">
+          <button
+            class="bg-sky-700 text-white rounded-4xl px-5 py-1.5 font-semibold hover:bg-sky-800"
+          >
+            Learn more
+          </button>
+          <button
+            class="bg-black border-2 rounded-4xl border-sky-700 py-1.5 px-4 text-sky-700 font-semibold hover:text-sky-800 hover:border-sky-800 hover:bg-[rgb(7,7,7)]"
+          >
+            Buy
+          </button>
+        </div>
+        <img
+          src="https://www.apple.com/newsroom/images/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/article/Apple-iPad-Pro-hero-240507_big.jpg.large_2x.jpg"
+          alt="watch-11-series"
+          class="w-full"
+        />
+      </div>
+    </div>
+
+    <!-- Footer starts here -->
+
+    <footer class="bg-[rgb(232,232,232)] mt-1">
+      <div
+        class="py-6 px-2 m-auto md:w-[65%] w-[98%] bg-[rgb(232,232,232)] text-[13px] text-gray-600"
+      >
+        <div>
+          <p>
+            ◊Instant cashback is available with the purchase of an eligible
+            product with qualifying American Express, Axis Bank and ICICI Bank
+            cards only. Minimum transaction value of ₹10001 applies. Click here
+            to see instant cashback amounts and eligible devices. Instant
+            cashback is available for up to two orders per rolling 90-day period
+            with an eligible card. Card eligibility is subject to terms and
+            conditions between you and your card issuer. Total transaction value
+            is calculated after any trade-in credit or eligible discount is
+            applied. Any subsequent order adjustment(s) or cancellation(s) may
+            result in instant cashback being recalculated, and any refund may be
+            adjusted to account for instant cashback clawback; this may result
+            in no refund being made to you. Offer may be revised or withdrawn at
+            any time without any prior notice. Additional terms apply. Instant
+            cashback is not available to business customers and cannot be
+            combined with Apple Store for Education or Corporate Employee
+            Purchase Plan pricing. Multiple separate orders cannot be combined
+            for instant cashback.
+          </p>
+          <br />
+
+          <p>
+            ‡No Cost EMI is available with the purchase of an eligible product
+            made using qualifying cards on 3- or 6-month tenures from most
+            leading card issuers. Monthly pricing is rounded to the nearest
+            rupee. Exact pricing will be provided by your card issuer, subject
+            to your card issuer’s terms and conditions. Minimum order spend
+            applies as per your card issuer’s threshold. No Cost EMI is not
+            available to business customers and cannot be combined with Apple
+            Store for Education or Corporate Employee Purchase Plan pricing.
+            Card eligibility is subject to terms and conditions between you and
+            your card issuer. Offer may be revised or withdrawn at any time
+            without any prior notice.
+          </p>
+          <br />
+
+          <p>
+            1. Testing conducted by Apple in July 2025 using AirPods Pro 3
+            paired with iPhone 16 with pre-release AirPods firmware and iOS 26.
+            Noise reduction was tested in accordance with IEC 60268-24.
+            Comparison made against the best-selling wireless in-ear headphones
+            commercially available at the time of testing. Performance depends
+            on device settings, environment and many other factors. <br /><br />
+            A subscription is required for Apple TV+.
+            <br /><br />
+            Features are subject to change. Some features, applications and
+            services may not be available in all regions or all languages.
+          </p>
+          <br />
+        </div>
+        <hr class="bg-gray-400 h-px border-none" />
+        <div class="mt-2 md:flex md:justify-between">
+
+          <div>
+          <!-- Section 1 -->
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">Shop and Learn</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Store</li>
+              <li>Mac</li>
+              <li>iPad</li>
+              <li>iPhone</li>
+              <li>Watch</li>
+              <li>AirPods</li>
+              <li>TV & Home</li>
+              <li>AirTag</li>
+              <li>Accessories</li>
+              <li>Gift Cards</li>
+            </ul>
+          </div>
+
+          <!-- Section 2 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">Apple Wallet</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Wallet</li>
+            </ul>
+          </div>
+
+          </div>
+
+          <div>
+          <!-- Section 3 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">Account</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Manage your Apple Account</li>
+              <li>Apple Store Account</li>
+              <li>iCloud.com</li>
+            </ul>
+          </div>
+
+          <!-- Section 4 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">Entertainment</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Apple One</li>
+              <li>Apple TV+</li>
+              <li>Apple Music</li>
+              <li>Apple Arcade</li>
+              <li>Apple Podcasts</li>
+              <li>Apple Books</li>
+              <li>Apple Store</li>
+            </ul>
+          </div>
+
+          </div>
+
+          <!-- Section 5 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">Apple Store</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Find a store</li>
+              <li>Genius Bar</li>
+              <li>Today at Apple</li>
+              <li>Group Reservations</li>
+              <li>Apple Camp</li>
+              <li>Apple Trade In</li>
+              <li>Ways to Buy</li>
+              <li>Recycling Programme</li>
+              <li>Order Status</li>
+              <li>Shopping Help</li>
+            </ul>
+          </div>
+
+          <div>
+
+          <!-- Section 6 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">For Business</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Apple and Business</li>
+              <li>Shop for Business</li>
+            </ul>
+          </div>
+
+          <!-- Section 7 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">For Education</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Apple and Education</li>
+              <li>Shop for Education</li>
+              <li>Shop for University</li>
+            </ul>
+          </div>
+
+          </div>
+
+          <div>
+
+          <!-- Section 8 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">Apple Values</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Accessibility</li>
+              <li>Education</li>
+              <li>environment</li>
+              <li>Privacy</li>
+              <li>Supply Chain Innovation</li>
+            </ul>
+          </div>
+
+          <!-- Section 9 -->
+
+          <div class="border-b md:border-none border-gray-400 py-2 scroll-px-12">
+            <button
+              class="w-full flex justify-between items-center md:cursor-default accordion-btn"
+            >
+              <span class="font-semibold">About Apple</span>
+              <span class="md:hidden">▼</span>
+            </button>
+
+            <ul
+              class="accordion-content md:block hidden space-y-2 mt-3 text-sm pl-2 text-gray-700"
+            >
+              <li>Newsroom</li>
+              <li>Apple Leadership</li>
+              <li>Carrer Opportunities</li>
+              <li>Investors</li>
+              <li>Ethics & Comilance</li>
+              <li>Events</li>
+              <li>Contact Apple</li>
+            </ul>
+          </div>
+          </div>
+        </div>
+        <div class="mt-4 mb-8">
+          <p>More ways to shop: <span class="text-sky-600 font-semibold underline"> Find an Apple Store </span>or <span class="text-sky-600 font-semibold underline">other retailer </span>near you. Or call <span class="text-sky-600 font-semibold underline">000800 040 1966.</span></p>
+        </div>
+        <hr class="bg-gray-400 h-px border-none" />
+        <div class="text-gray-700 md:flex md:justify-between text-[.8rem]">
+          <div class="mt-5">
+            <div class="md:hidden font-semibold">
+            <p>India</p>
+            <br>
+            </div>
+            <p>Copyright © 2025 Apple Inc. All rights reserved.</p>
+          </div>
+          <div class="md:mt-5">
+            <p>Privacy Policy  |  Terms of Use  |  Sales Policy  |  Legal   |  Site Map </p>
+          </div>
+          <div class="hidden md:block md:mt-5">
+            <p>India</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      // Toggle on button click
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Close when clicking any link inside the menu
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+
+      // close on clicking anywhere
+      mobileMenu.addEventListener("click", function () {
+        mobileMenu.classList.add("hidden");
+      });
+
+      // ---------------------
+
+      const buttons = document.querySelectorAll(".accordion-btn");
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (window.innerWidth >= 768) return; // Disable on desktop
+
+          const content = btn.nextElementSibling;
+
+          content.classList.toggle("hidden");
+          btn.querySelector("span:last-child").textContent =
+            content.classList.contains("hidden") ? "▼" : "▲";
+        });
+      });
+    </script>
+  </body>
+</html>
