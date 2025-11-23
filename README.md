@@ -6,7 +6,10 @@ This project recreates the modern Apple design with responsive sections, product
 ---
 
 ## 📸 Preview
-Will add soon
+
+Pc:
+
+<img src="./src/image.png" />
 
 ---
 
