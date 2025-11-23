@@ -11,6 +11,10 @@ Pc:
 
 <img src="./src/image.png" />
 
+Phone:
+
+<img src="./src/Screenshot_23-11-2025_221347_127.0.0.1.jpeg" />
+
 ---
 
 ## 🛠️ Tech Stack
